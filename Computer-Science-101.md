@@ -5,4 +5,6 @@ Finalizado módulo 1 em 19/02/2017.
 - comando print para escrever valores na tela: inicialmente com números e operações básicas.
 - criadores do Fortan e Cobol tiveram grande influência nas linguagens de programação mais modernas.
 - expression: o resultado de uma expressão pode ser atribuído a outra variável. 
-- string: operações com string e comando find.
+- string: operações com string e como obter partes de um string, opção text[:], text[:-2] e text[-3:]
+- comando find aplicado a string: text.find('hoo', start_find), onde start_find é um número indicando o início da busca no string.
+- comando str(number): transforma number em um string.
