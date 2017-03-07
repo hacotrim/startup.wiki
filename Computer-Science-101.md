@@ -8,3 +8,24 @@ Finalizado módulo 1 em 19/02/2017.
 - string: operações com string e como obter partes de um string, opção text[:], text[:-2] e text[-3:]
 - comando find aplicado a string: text.find('hoo', start_find), onde start_find é um número indicando o início da busca no string.
 - comando str(number): transforma number em um string.
+
+Finalizado modulo 2 em 21/02/2017.
+Exemplo ruim de procedure:
+def find_last2(search, target):
+    find = search.find(target)
+    last = find
+    if find == -1:
+        return -1
+    while find > -1:
+        last = find
+        find = search.find(target,find+1)
+    return last
+    
+Bom exemplo de procedure:
+def find_last(s,t):
+    last_pos = -1
+    while True:
+        pos = s.find(t, last_pos+1)
+        if pos == -1:
+            return last_pos
+        last_pos = pos
